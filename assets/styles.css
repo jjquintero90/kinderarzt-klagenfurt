@@ -154,6 +154,9 @@ section { padding: clamp(4rem, 9vw, 6.5rem) 0; }
 .section-alt { background: var(--paper); }
 
 /* Services */
+.service-photos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-bottom: 1.25rem; }
+.service-photos img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); display: block; }
+@media (max-width: 640px) { .service-photos { grid-template-columns: 1fr; } }
 .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
 .service {
   background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.7rem;
